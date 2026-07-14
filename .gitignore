@@ -1,0 +1,20 @@
+# Environment files (contain secrets)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+ENV/
+env/
+
+# Packaging
+*.egg-info/
+video_processing_worker.egg-info/
+build/
+dist/
+
